@@ -1,0 +1,60 @@
+# ════════════════════════════════════════════════════════
+#  Dockerfile.gpu — Imagen con soporte CUDA para inferencia local
+#  Basada en nvidia/cuda en vez de python:slim
+# ════════════════════════════════════════════════════════
+
+# ── Stage 1: builder ────────────────────────────────────
+FROM nvidia/cuda:12.4.1-devel-ubuntu22.04 AS builder
+
+ENV DEBIAN_FRONTEND=noninteractive
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.12 \
+    python3-pip \
+    gcc \
+    libpq-dev \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /build
+COPY requirements.txt .
+RUN pip3 install --no-cache-dir --prefix=/install -r requirements.txt
+
+# ── Dependencias extras para LLM local (descomentar) ────
+# COPY requirements-llm.txt .
+# RUN pip3 install --no-cache-dir --prefix=/install -r requirements-llm.txt
+
+
+# ── Stage 2: runtime ────────────────────────────────────
+FROM nvidia/cuda:12.4.1-runtime-ubuntu22.04 AS runtime
+
+ENV DEBIAN_FRONTEND=noninteractive \
+    PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONPATH=/app/nodozero \
+    NVIDIA_VISIBLE_DEVICES=all \
+    NVIDIA_DRIVER_CAPABILITIES=compute,utility
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    python3.12 \
+    libpq5 \
+    curl \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY --from=builder /install /usr/local
+COPY nodozero/ ./nodozero/
+
+# ── Modelos locales (opcional, montar como volumen) ─────
+# COPY models/ ./models/
+ENV MODEL_CACHE_DIR=/app/models
+
+HEALTHCHECK --interval=15s --timeout=5s --start-period=30s --retries=3 \
+    CMD curl -f http://localhost:${FASTAPI_PORT:-8000}/health || exit 1
+
+EXPOSE 8000 8080
+
+RUN groupadd -r appuser && useradd -r -g appuser appuser
+USER appuser
+
+CMD ["python3", "-m", "nodozero.main"]

@@ -1,0 +1,25 @@
+# ── Core async runtime ──────────────────────────────────
+asyncpg>=0.29.0            # PostgreSQL driver asíncrono (pool, migraciones, CRUD)
+psycopg2-binary>=2.9.9     # PostgreSQL driver síncrono (run_agent.py / demo con trazabilidad)
+
+# ── Servidores HTTP ─────────────────────────────────────
+fastapi>=0.115.0           # API REST moderna con validación Pydantic
+uvicorn[standard]>=0.32.0  # ASGI server para FastAPI (con uvloop + httptools)
+aiohttp>=3.10.0            # Servidor HTTP alternativo / compatibilidad
+
+# ── Validación y serialización ──────────────────────────
+pydantic>=2.9.0            # Modelos de request/response en FastAPI
+
+# ── LLM client (descomentar según proveedor) ────────────
+# openai>=1.54.0           # Si se usa OpenAI / Azure OpenAI
+# anthropic>=0.39.0        # Si se usa Anthropic Claude
+# httpx>=0.27.0            # Cliente HTTP genérico para APIs de LLM propias
+
+# ── Observabilidad opcional ─────────────────────────────
+# prometheus-client>=0.21.0  # Métricas Prometheus si se expone /metrics
+# structlog>=24.1.0          # Logging estructurado en JSON
+
+# ── Desarrollo / testing ────────────────────────────────
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+ruff>=0.7.0                # Linter + formatter rápido
