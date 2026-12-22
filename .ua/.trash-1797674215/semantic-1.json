@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "file:nodozero/audit.py",
+      "summary": "Registro de auditoría persistente para eventos de tareas y agentes. Almacena trazas de ejecución en PostgreSQL y permite consultar historial y estadísticas de rendimiento por agente.",
+      "tags": [
+        "código",
+        "auditoría",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/audit.py:AuditTrail",
+      "summary": "Clase AuditTrail en audit.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 13 de audit.py."
+    },
+    {
+      "id": "file:nodozero/circuit_breaker.py",
+      "summary": "Interruptor de circuito para proteger llamadas a subagentes contra fallos en cascada. Gestiona estados cerrado/abierto/medio-abierto con tiempo de recuperación y umbral de fallos configurable.",
+      "tags": [
+        "código",
+        "resiliencia",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/circuit_breaker.py:CircuitBreaker",
+      "summary": "Clase CircuitBreaker en circuit_breaker.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 45 de circuit_breaker.py."
+    },
+    {
+      "id": "file:nodozero/config.py",
+      "summary": "Carga de configuración centralizada desde variables de entorno. Proporciona helpers tipados (string, float, int) y expone la configuración como una instancia de la clase Config.",
+      "tags": [
+        "código",
+        "configuración",
+        "exportaciones",
+        "clases",
+        "funciones"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:nodozero/config.py:_env",
+      "summary": "Función _env en config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 20 de config.py."
+    },
+    {
+      "id": "function:nodozero/config.py:_env_str",
+      "summary": "Función _env_str en config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 31 de config.py."
+    },
+    {
+      "id": "function:nodozero/config.py:_env_float",
+      "summary": "Función _env_float en config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 35 de config.py."
+    },
+    {
+      "id": "function:nodozero/config.py:_env_int",
+      "summary": "Función _env_int en config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 39 de config.py."
+    },
+    {
+      "id": "class:nodozero/config.py:Config",
+      "summary": "Clase Config en config.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 44 de config.py."
+    },
+    {
+      "id": "file:nodozero/endpoints.py",
+      "summary": "Endpoints REST (FastAPI) y WebSocket (aiohttp) para el orquestador de subagentes. Incluye autenticación por API key, envío de tareas, consulta de estado, health check y trazas en tiempo real.",
+      "tags": [
+        "código",
+        "api-handler",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:nodozero/endpoints.py:_aiohttp_authorized",
+      "summary": "Función _aiohttp_authorized en endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 76 de endpoints.py."
+    },
+    {
+      "id": "function:nodozero/endpoints.py:create_fastapi_app",
+      "summary": "Función create_fastapi_app en endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Definida en la línea 88 de endpoints.py."
+    },
+    {
+      "id": "function:nodozero/endpoints.py:start_aiohttp",
+      "summary": "Función start_aiohttp en endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 251 de endpoints.py."
+    },
+    {
+      "id": "function:nodozero/endpoints.py:run_servers",
+      "summary": "Función run_servers en endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 300 de endpoints.py."
+    },
+    {
+      "id": "file:nodozero/events_bus.py",
+      "summary": "Bus de eventos pub/sub basado en asyncio.Queue. Permite a componentes suscribirse, publicar y hacer streaming de eventos de forma desacoplada.",
+      "tags": [
+        "código",
+        "eventos",
+        "exportaciones",
+        "clases",
+        "funciones"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/events_bus.py:EventBus",
+      "summary": "Clase EventBus en events_bus.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 19 de events_bus.py."
+    },
+    {
+      "id": "file:nodozero/heartbeat.py",
+      "summary": "Bucle de heartbeat periódico y watchdog para monitorizar workers activos. Detecta workers inactivos y ejecuta callbacks de recuperación.",
+      "tags": [
+        "código",
+        "monitorización",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/heartbeat.py:HeartbeatLoop",
+      "summary": "Clase HeartbeatLoop en heartbeat.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 14 de heartbeat.py."
+    },
+    {
+      "id": "class:nodozero/heartbeat.py:Watchdog",
+      "summary": "Clase Watchdog en heartbeat.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 51 de heartbeat.py."
+    },
+    {
+      "id": "file:nodozero/main.py",
+      "summary": "Punto de entrada principal del orquestador de subagentes NODOZERO. Inicializa PostgreSQL, el bus de eventos, el programador de tareas, los workers, los loops de heartbeat y el watchdog, y arranca los servidores FastAPI y aiohttp.",
+      "tags": [
+        "código",
+        "entrada",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:nodozero/main.py:main",
+      "summary": "Función main en main.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Definida en la línea 27 de main.py."
+    },
+    {
+      "id": "function:nodozero/main.py:_on_dead_workers",
+      "summary": "Función _on_dead_workers en main.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 138 de main.py."
+    },
+    {
+      "id": "file:nodozero/models.py",
+      "summary": "Modelos de datos y enumeraciones del sistema. Define TaskStatus, EventType, TaskRecord, WorkerHeartbeat y AgentTask con serialización a diccionario.",
+      "tags": [
+        "código",
+        "modelo-de-datos",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/models.py:TaskRecord",
+      "summary": "Clase TaskRecord en models.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 37 de models.py."
+    },
+    {
+      "id": "file:nodozero/persistence.py",
+      "summary": "Capa de persistencia en PostgreSQL mediante asyncpg. Gestiona conexión, migraciones, guardado y carga de tareas, heartbeats, eventos de auditoría y trabajadores muertos.",
+      "tags": [
+        "código",
+        "persistencia",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/persistence.py:PersistenceLayer",
+      "summary": "Clase PersistenceLayer en persistence.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 16 de persistence.py."
+    },
+    {
+      "id": "file:nodozero/subagents.py",
+      "summary": "Ejecutor de subagentes con LLM asíncrono (AsyncLLM), circuit breaker y pool de agentes. Gestiona ejecución de tareas con reintentos, timeouts, heartbeats y cierre ordenado.",
+      "tags": [
+        "código",
+        "subagente",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/subagents.py:SubAgentHeartbeat",
+      "summary": "Clase SubAgentHeartbeat en subagents.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 26 de subagents.py."
+    },
+    {
+      "id": "class:nodozero/subagents.py:SubAgent",
+      "summary": "Clase SubAgent en subagents.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 53 de subagents.py."
+    },
+    {
+      "id": "class:nodozero/subagents.py:AgentPool",
+      "summary": "Clase AgentPool en subagents.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 220 de subagents.py."
+    },
+    {
+      "id": "file:nodozero/tasks.py",
+      "summary": "Workers y programador de tareas asíncronas. TaskWorker ejecuta tareas desde la base de datos con manejo de errores y reintentos; TaskScheduler gestiona el registro y arranque de workers.",
+      "tags": [
+        "código",
+        "tareas",
+        "exportaciones",
+        "clases"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "class:nodozero/tasks.py:TaskWorker",
+      "summary": "Clase TaskWorker en tasks.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 18 de tasks.py."
+    },
+    {
+      "id": "class:nodozero/tasks.py:TaskScheduler",
+      "summary": "Clase TaskScheduler en tasks.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 128 de tasks.py."
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:nodozero/config.py:_env_str",
+      "target": "function:nodozero/config.py:_env",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:nodozero/config.py:_env_float",
+      "target": "function:nodozero/config.py:_env",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:nodozero/config.py:_env_int",
+      "target": "function:nodozero/config.py:_env",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:nodozero/endpoints.py",
+      "target": "function:nodozero/endpoints.py:_aiohttp_authorized",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:nodozero/main.py:main",
+      "target": "function:nodozero/main.py:_on_dead_workers",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:nodozero/subagents.py:SubAgent",
+      "target": "class:nodozero/subagents.py:SubAgentHeartbeat",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

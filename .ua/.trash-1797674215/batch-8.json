@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agents/skills/redis-security/references/acls.md",
+      "type": "document",
+      "name": "acls.md",
+      "filePath": ".agents/skills/redis-security/references/acls.md",
+      "summary": "Documentación acls.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-security/references/auth.md",
+      "type": "document",
+      "name": "auth.md",
+      "filePath": ".agents/skills/redis-security/references/auth.md",
+      "summary": "Documentación auth.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-security/references/network.md",
+      "type": "document",
+      "name": "network.md",
+      "filePath": ".agents/skills/redis-security/references/network.md",
+      "summary": "Documentación network.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

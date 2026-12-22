@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+  # ── Base de datos PostgreSQL ──────────────────────────
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: async_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # ── Aplicación de agentes ─────────────────────────────
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_DSN: "postgresql://postgres:postgres@db:5432/async_db"
+      # Demo síncrona (run_agent.py): credenciales del entorno, nunca en código.
+      DB_HOST: "db"
+      DB_PORT: "5432"
+      DB_NAME: "async_db"
+      DB_USER: "postgres"
+      DB_PASSWORD: "${DB_PASSWORD:-}"
+      FASTAPI_PORT: "8000"
+      AIOHTTP_PORT: "8080"
+      # Autenticación: vacío por defecto; define API_KEY en .env para activarla.
+      API_KEY: "${API_KEY:-}"
+      API_KEY_HEADER: "${API_KEY_HEADER:-X-API-Key}"
+      # Circuit breakers de agentes.
+      CIRCUIT_BREAKER_FAILURE_THRESHOLD: "${CIRCUIT_BREAKER_FAILURE_THRESHOLD:-5}"
+      CIRCUIT_BREAKER_RECOVERY_TIMEOUT: "${CIRCUIT_BREAKER_RECOVERY_TIMEOUT:-30}"
+      CIRCUIT_BREAKER_HALF_OPEN_CALLS: "${CIRCUIT_BREAKER_HALF_OPEN_CALLS:-1}"
+    ports:
+      - "8000:8000"   # FastAPI
+      - "8080:8080"   # aiohttp
+    restart: unless-stopped
+
+volumes:
+  pgdata:

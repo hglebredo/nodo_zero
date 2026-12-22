@@ -1,0 +1,9 @@
+# ── Solo necesario si se usa el Dockerfile.gpu ──────────
+torch==2.4.1+cu124       # PyTorch con CUDA (instalar wheel específica en producción)
+transformers>=4.45.0     # HuggingFace Transformers para modelos locales
+accelerate>=0.34.0       # Acceleración de inferencia
+sentencepiece>=0.2.0     # Tokenizers SentencePiece/BPE
+safetensors>=0.4.0       # Carga segura de pesos de modelo
+
+# --extra-index-url https://download.pytorch.org/whl/cu124
+# torch==2.4.1

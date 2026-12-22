@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agents/skills/redis-connections/references/blocking.md",
+      "summary": "Documentación blocking.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-connections/references/client-cache.md",
+      "summary": "Documentación client-cache.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-connections/references/pipelining.md",
+      "summary": "Documentación pipelining.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-connections/references/pooling.md",
+      "summary": "Documentación pooling.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-connections/references/timeouts.md",
+      "summary": "Documentación timeouts.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

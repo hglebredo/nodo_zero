@@ -1,0 +1,330 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agents/skills/add-agent-memory/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/add-agent-memory/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/add-agent-playbooks/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/add-context-gateway/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/add-context-gateway/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.agents/skills/add-intent-router/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/add-intent-router/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/add-lens/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/add-lens/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/add-redis-iris/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/add-redis-iris/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-clustering/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-clustering/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-clustering/references/hash-tags.md",
+      "type": "document",
+      "name": "hash-tags.md",
+      "filePath": ".agents/skills/redis-clustering/references/hash-tags.md",
+      "summary": "Documentación hash-tags.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-clustering/references/read-replicas.md",
+      "type": "document",
+      "name": "read-replicas.md",
+      "filePath": ".agents/skills/redis-clustering/references/read-replicas.md",
+      "summary": "Documentación read-replicas.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-connections/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-connections/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-core/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-core/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-core/references/choose-data-structure.md",
+      "type": "document",
+      "name": "choose-data-structure.md",
+      "filePath": ".agents/skills/redis-core/references/choose-data-structure.md",
+      "summary": "Documentación choose-data-structure.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-core/references/key-naming.md",
+      "type": "document",
+      "name": "key-naming.md",
+      "filePath": ".agents/skills/redis-core/references/key-naming.md",
+      "summary": "Documentación key-naming.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-docs-mcp/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-docs-mcp/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-observability/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-observability/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-observability/references/commands.md",
+      "type": "document",
+      "name": "commands.md",
+      "filePath": ".agents/skills/redis-observability/references/commands.md",
+      "summary": "Documentación commands.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-observability/references/metrics.md",
+      "type": "document",
+      "name": "metrics.md",
+      "filePath": ".agents/skills/redis-observability/references/metrics.md",
+      "summary": "Documentación metrics.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-search/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-security/SKILL.md",
+      "type": "document",
+      "name": "SKILL.md",
+      "filePath": ".agents/skills/redis-security/SKILL.md",
+      "summary": "Documentación SKILL.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.pytest_cache/README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": ".pytest_cache/README.md",
+      "summary": "Documentación README.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.pytest_cache/CACHEDIR.TAG",
+      "type": "file",
+      "name": "CACHEDIR.TAG",
+      "filePath": ".pytest_cache/CACHEDIR.TAG",
+      "summary": "Archivo CACHEDIR.TAG del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .tag."
+    },
+    {
+      "id": "file:.pytest_cache/v/cache/lastfailed",
+      "type": "file",
+      "name": "lastfailed",
+      "filePath": ".pytest_cache/v/cache/lastfailed",
+      "summary": "Archivo lastfailed del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.pytest_cache/v/cache/nodeids",
+      "type": "file",
+      "name": "nodeids",
+      "filePath": ".pytest_cache/v/cache/nodeids",
+      "summary": "Archivo nodeids del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.ruff_cache/0.17.8/13176395697806144072",
+      "type": "file",
+      "name": "13176395697806144072",
+      "filePath": ".ruff_cache/0.17.8/13176395697806144072",
+      "summary": "Archivo 13176395697806144072 del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.ruff_cache/0.17.8/132972358229075841",
+      "type": "file",
+      "name": "132972358229075841",
+      "filePath": ".ruff_cache/0.17.8/132972358229075841",
+      "summary": "Archivo 132972358229075841 del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    }
+  ],
+  "edges": []
+}

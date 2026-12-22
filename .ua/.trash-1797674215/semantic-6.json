@@ -1,0 +1,195 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agents/skills/redis-search/references/aggregate-cursors.md",
+      "summary": "Documentación aggregate-cursors.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/aggregate-pipeline.md",
+      "summary": "Documentación aggregate-pipeline.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/algorithm-choice.md",
+      "summary": "Documentación algorithm-choice.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/command-selection.md",
+      "summary": "Documentación command-selection.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/debugging.md",
+      "summary": "Documentación debugging.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/dialect.md",
+      "summary": "Documentación dialect.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/field-types.md",
+      "summary": "Documentación field-types.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/ft-create-options.md",
+      "summary": "Documentación ft-create-options.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/hybrid-search.md",
+      "summary": "Documentación hybrid-search.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/index-creation.md",
+      "summary": "Documentación index-creation.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/index-management.md",
+      "summary": "Documentación index-management.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/json-indexing.md",
+      "summary": "Documentación json-indexing.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/query-optimization.md",
+      "summary": "Documentación query-optimization.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/query-syntax.md",
+      "summary": "Documentación query-syntax.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/rag-pattern.md",
+      "summary": "Documentación rag-pattern.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/result-shaping.md",
+      "summary": "Documentación result-shaping.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/search-syntax-primitives.md",
+      "summary": "Documentación search-syntax-primitives.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/text-tokenization.md",
+      "summary": "Documentación text-tokenization.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/vector-query.md",
+      "summary": "Documentación vector-query.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

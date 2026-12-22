@@ -1,0 +1,67 @@
+# ── Git ─────────────────────────────────────────────────
+.git
+.gitignore
+.github
+
+# ── Python artifacts ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ── Virtual environments ────────────────────────────────
+venv/
+.venv/
+env/
+.env
+.env.*
+!.env.example
+
+# ── IDE / editors ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Testing & coverage ──────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# ── Linting / formatting ────────────────────────────────
+.ruff_cache/
+.mypy_cache/
+
+# ── Docker itself ───────────────────────────────────────
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# ── OS files ────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Logs & temp ─────────────────────────────────────────
+*.log
+logs/
+tmp/
+temp/
+
+# ── Documentation ───────────────────────────────────────
+docs/
+README.md
+CHANGELOG.md
+LICENSE
+
+# ── Secrets / credentials (nunca en la imagen) ──────────
+secrets/
+*.pem
+*.key
+credentials.json
