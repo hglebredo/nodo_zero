@@ -1,0 +1,83 @@
+{
+  "nodes": [
+    {
+      "id": "document:docs/01-arquitectura.md",
+      "type": "document",
+      "name": "01-arquitectura.md",
+      "filePath": "docs/01-arquitectura.md",
+      "summary": "Documentación 01-arquitectura.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/02-api.md",
+      "type": "document",
+      "name": "02-api.md",
+      "filePath": "docs/02-api.md",
+      "summary": "Documentación 02-api.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/03-persistencia.md",
+      "type": "document",
+      "name": "03-persistencia.md",
+      "filePath": "docs/03-persistencia.md",
+      "summary": "Documentación 03-persistencia.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/04-observabilidad.md",
+      "type": "document",
+      "name": "04-observabilidad.md",
+      "filePath": "docs/04-observabilidad.md",
+      "summary": "Documentación 04-observabilidad.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/05-testing.md",
+      "type": "document",
+      "name": "05-testing.md",
+      "filePath": "docs/05-testing.md",
+      "summary": "Documentación 05-testing.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/06-hallazgos.md",
+      "type": "document",
+      "name": "06-hallazgos.md",
+      "filePath": "docs/06-hallazgos.md",
+      "summary": "Documentación 06-hallazgos.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": []
+}

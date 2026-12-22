@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/references/content.md",
+      "summary": "Documentación content.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/references/first-success.md",
+      "summary": "Documentación first-success.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/references/integration.md",
+      "summary": "Documentación integration.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/references/memory-extraction.md",
+      "summary": "Documentación memory-extraction.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/references/provisioning.md",
+      "summary": "Documentación provisioning.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:.agents/skills/add-agent-playbooks/references/response-cache.md",
+      "summary": "Documentación response-cache.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

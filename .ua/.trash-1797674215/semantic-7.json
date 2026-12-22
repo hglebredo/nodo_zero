@@ -1,0 +1,35 @@
+{
+  "nodes": [
+    {
+      "id": "document:.agents/skills/redis-search/references/clients/java-jedis.md",
+      "summary": "Documentación java-jedis.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/clients/python-redis-py.md",
+      "summary": "Documentación python-redis-py.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "document:.agents/skills/redis-search/references/clients/python-redisvl.md",
+      "summary": "Documentación python-redisvl.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "complex"
+    }
+  ],
+  "edges": []
+}

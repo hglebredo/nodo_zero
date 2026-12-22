@@ -1,0 +1,65 @@
+{
+  "nodes": [
+    {
+      "id": "config:graphify-out/cache/ast/v0.9.68-s4/f996d17fb2dcca073804ffdfd759cf66d70aa778771758b5ec29bdb64d93c40b.json",
+      "summary": "Archivo de configuración f996d17fb2dcca073804ffdfd759cf66d70aa778771758b5ec29bdb64d93c40b.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:graphify-out/cache/ast/v0.9.68-s4/fa37c1ad0e7ffd1ef17d4c7ae1fe4b1a66c37fbef7d41043afb72a6257640705.json",
+      "summary": "Archivo de configuración fa37c1ad0e7ffd1ef17d4c7ae1fe4b1a66c37fbef7d41043afb72a6257640705.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:graphify-out/cache/ast/v0.9.68-s4/fd4263cab00d852e196ac413e0b5fcf862d47b700c04fefdc1f5b1f9a90e0974.json",
+      "summary": "Archivo de configuración fd4263cab00d852e196ac413e0b5fcf862d47b700c04fefdc1f5b1f9a90e0974.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:graphify-out/cache/ast/v0.9.68-s4/fdb951b8a98b91dec90fa4b171fa5c4d197ae4897dfdda6e1ae4bfdb2565d3ff.json",
+      "summary": "Archivo de configuración fdb951b8a98b91dec90fa4b171fa5c4d197ae4897dfdda6e1ae4bfdb2565d3ff.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:graphify-out/cache/ast/v0.9.68-s4/fdf03202273b311f663249161df87bdf442d36712e07223e98d0e3e14046484d.json",
+      "summary": "Archivo de configuración fdf03202273b311f663249161df87bdf442d36712e07223e98d0e3e14046484d.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:graphify-out/cache/ast/v0.9.68-s4/ff83f6c73b3d6005cfc8755c3805bb0500dcae0b0cab5721e3a05b03663570a1.json",
+      "summary": "Archivo de configuración ff83f6c73b3d6005cfc8755c3805bb0500dcae0b0cab5721e3a05b03663570a1.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": []
+}

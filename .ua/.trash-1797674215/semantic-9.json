@@ -1,0 +1,111 @@
+{
+  "nodes": [
+    {
+      "id": "config:.env.example",
+      "summary": "Archivo de configuración .env.example. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "resource:Makefile",
+      "summary": "Archivo de construcción Makefile. Define objetivos para ejecutar, probar y desplegar el proyecto.",
+      "tags": [
+        "sistema-de-construcción",
+        "automatización"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:README.md",
+      "summary": "Documentación README.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "table:init.sql",
+      "summary": "Archivo de datos init.sql. Define estructura o contenido gestionado por el proyecto.",
+      "tags": [
+        "datos",
+        "base-de-datos",
+        "esquema"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "service:Dockerfile.gpu",
+      "type": "service",
+      "name": "Dockerfile.gpu",
+      "filePath": "Dockerfile.gpu",
+      "summary": "Archivo Dockerfile.gpu del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .gpu."
+    },
+    {
+      "id": "config:pytest.ini",
+      "type": "config",
+      "name": "pytest.ini",
+      "filePath": "pytest.ini",
+      "summary": "Archivo pytest.ini del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .ini."
+    },
+    {
+      "id": "document:requirements-llm.txt",
+      "type": "document",
+      "name": "requirements-llm.txt",
+      "filePath": "requirements-llm.txt",
+      "summary": "Archivo requirements-llm.txt del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .txt."
+    },
+    {
+      "id": "document:requirements.txt",
+      "type": "document",
+      "name": "requirements.txt",
+      "filePath": "requirements.txt",
+      "summary": "Archivo requirements.txt del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .txt."
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:README.md",
+      "target": "file:nodozero/main.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "table:init.sql",
+      "target": "file:nodozero/persistence.py",
+      "type": "migrates",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}

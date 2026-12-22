@@ -1,0 +1,27 @@
+# ═══════════════════════════════════════════════════════
+#  ruff.toml — Configuración canónica del linter
+#  (ruff ≥0.17 amplía sus reglas por defecto; este archivo
+#   fija el ruleset del proyecto para que CI sea determinista)
+# ═══════════════════════════════════════════════════════
+
+line-length = 120
+target-version = "py311"
+
+[lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+ignore = [
+    "BLE001",  # catch-all intencional: auditoría no crítica y shutdown graceful
+    "SIM105",  # contextlib.suppress vs try/except/pass (preferencia del autor)
+    "UP042",   # enums str-mixin: se comparan/serializan como strings (SQL, API)
+]
+
+[lint.isort]
+# Los módulos se importan por nombre plano (pythonpath = nodozero en pytest.ini)
+known-first-party = [
+    "audit", "circuit_breaker", "config", "endpoints", "events_bus",
+    "fakes", "heartbeat", "main", "models", "persistence", "run_agent",
+    "subagents", "tasks",
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["B011"]  # asserts en tests: son el punto de la suite

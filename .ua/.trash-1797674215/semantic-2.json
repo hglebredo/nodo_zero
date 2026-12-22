@@ -1,0 +1,1366 @@
+{
+  "nodes": [
+    {
+      "id": "file:tests/fakes.py",
+      "summary": "Pruebas unitarias para el módulo fakes del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "exportaciones",
+        "clases",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/fakes.py:task_row",
+      "summary": "Función task_row en fakes.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 359 de fakes.py."
+    },
+    {
+      "id": "function:tests/fakes.py:trace_row",
+      "summary": "Función trace_row en fakes.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 380 de fakes.py."
+    },
+    {
+      "id": "function:tests/fakes.py:hb_row",
+      "summary": "Función hb_row en fakes.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 395 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakeConn",
+      "summary": "Clase FakeConn en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 20 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:_AcquireCtx",
+      "summary": "Clase _AcquireCtx en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 78 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakePool",
+      "summary": "Clase FakePool en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 91 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakeDB",
+      "summary": "Clase FakeDB en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 111 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakeLLM",
+      "summary": "Clase FakeLLM en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 197 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:ScriptedAgent",
+      "summary": "Clase ScriptedAgent en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 219 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakeWorker",
+      "summary": "Clase FakeWorker en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 244 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakePGCursor",
+      "summary": "Clase FakePGCursor en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 263 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakePGConn",
+      "summary": "Clase FakePGConn en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 286 de fakes.py."
+    },
+    {
+      "id": "class:tests/fakes.py:FakePGPool",
+      "summary": "Clase FakePGPool en fakes.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 329 de fakes.py."
+    },
+    {
+      "id": "file:tests/test_audit.py",
+      "summary": "Pruebas unitarias para el módulo audit del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_log_event_saves_to_db",
+      "summary": "Función test_log_event_saves_to_db en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 17 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_log_event_emits_trace_event_to_bus",
+      "summary": "Función test_log_event_emits_trace_event_to_bus en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 32 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_log_event_skips_bus_when_on_audit_hook_set",
+      "summary": "Función test_log_event_skips_bus_when_on_audit_hook_set en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 58 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_set_bus_after_construction",
+      "summary": "Función test_set_bus_after_construction en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 72 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_get_task_trace_ordered_and_mapped",
+      "summary": "Función test_get_task_trace_ordered_and_mapped en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 95 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_get_recent_events_respects_limit",
+      "summary": "Función test_get_recent_events_respects_limit en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 118 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_get_stats_aggregates_counts",
+      "summary": "Función test_get_stats_aggregates_counts en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 130 de test_audit.py."
+    },
+    {
+      "id": "function:tests/test_audit.py:test_get_agent_performance_converts_avg_to_float",
+      "summary": "Función test_get_agent_performance_converts_avg_to_float en test_audit.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 173 de test_audit.py."
+    },
+    {
+      "id": "file:tests/test_auth.py",
+      "summary": "Pruebas unitarias para el módulo auth del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_auth.py:_build_app",
+      "summary": "Función _build_app en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 22 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:secured_app",
+      "summary": "Función secured_app en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 36 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:secured_client",
+      "summary": "Función secured_client en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 42 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_secured_app_marks_auth_enabled",
+      "summary": "Función test_secured_app_marks_auth_enabled en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 60 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_protected_endpoint_requires_key",
+      "summary": "Función test_protected_endpoint_requires_key en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 66 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_invalid_key_is_rejected",
+      "summary": "Función test_invalid_key_is_rejected en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 73 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_valid_key_allows_request",
+      "summary": "Función test_valid_key_allows_request en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 80 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_health_endpoint_is_public",
+      "summary": "Función test_health_endpoint_is_public en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 88 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_every_other_endpoint_requires_key",
+      "summary": "Función test_every_other_endpoint_requires_key en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 101 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_websocket_accepts_valid_api_key",
+      "summary": "Función test_websocket_accepts_valid_api_key en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 108 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_websocket_rejects_missing_api_key",
+      "summary": "Función test_websocket_rejects_missing_api_key en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 115 de test_auth.py."
+    },
+    {
+      "id": "function:tests/test_auth.py:test_aiohttp_helper_honours_api_key",
+      "summary": "Función test_aiohttp_helper_honours_api_key en test_auth.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 122 de test_auth.py."
+    },
+    {
+      "id": "file:tests/test_endpoints.py",
+      "summary": "Pruebas unitarias para el módulo endpoints del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:client",
+      "summary": "Función client en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 37 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_create_fastapi_app_returns_app_and_sets_bus",
+      "summary": "Función test_create_fastapi_app_returns_app_and_sets_bus en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 44 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_create_fastapi_app_returns_none_without_fastapi",
+      "summary": "Función test_create_fastapi_app_returns_none_without_fastapi en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 50 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_submit_task_returns_201",
+      "summary": "Función test_submit_task_returns_201 en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 59 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_submit_task_without_payload",
+      "summary": "Función test_submit_task_without_payload en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 75 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_submit_task_requires_name",
+      "summary": "Función test_submit_task_requires_name en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 81 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_get_task_404_when_missing",
+      "summary": "Función test_get_task_404_when_missing en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 88 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_get_task_200_when_exists",
+      "summary": "Función test_get_task_200_when_exists en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 94 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_task_trace_404_when_no_events",
+      "summary": "Función test_task_trace_404_when_no_events en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 111 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_task_trace_200_with_events",
+      "summary": "Función test_task_trace_200_with_events en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 117 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_health_ok_when_no_dead_workers",
+      "summary": "Función test_health_ok_when_no_dead_workers en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 132 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_health_degraded_when_dead_workers",
+      "summary": "Función test_health_degraded_when_dead_workers en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 144 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_agent_performance",
+      "summary": "Función test_agent_performance en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 155 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_heartbeats_endpoint",
+      "summary": "Función test_heartbeats_endpoint en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 170 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_workers_dead_endpoint",
+      "summary": "Función test_workers_dead_endpoint en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 190 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_recent_events_default_limit",
+      "summary": "Función test_recent_events_default_limit en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 201 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_recent_events_clamps_limit",
+      "summary": "Función test_recent_events_clamps_limit en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 209 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_ws_trace_sends_snapshot_then_history",
+      "summary": "Función test_ws_trace_sends_snapshot_then_history en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 221 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_ws_trace_without_bus_uses_local_fallback",
+      "summary": "Función test_ws_trace_without_bus_uses_local_fallback en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 243 de test_endpoints.py."
+    },
+    {
+      "id": "function:tests/test_endpoints.py:test_start_aiohttp_returns_none_when_not_installed",
+      "summary": "Función test_start_aiohttp_returns_none_when_not_installed en test_endpoints.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 257 de test_endpoints.py."
+    },
+    {
+      "id": "file:tests/test_heartbeat.py",
+      "summary": "Pruebas unitarias para el módulo heartbeat del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_heartbeat.py:test_heartbeat_sends_beats_with_active_counter",
+      "summary": "Función test_heartbeat_sends_beats_with_active_counter en test_heartbeat.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 13 de test_heartbeat.py."
+    },
+    {
+      "id": "function:tests/test_heartbeat.py:test_heartbeat_stop_terminates_loop",
+      "summary": "Función test_heartbeat_stop_terminates_loop en test_heartbeat.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 27 de test_heartbeat.py."
+    },
+    {
+      "id": "function:tests/test_heartbeat.py:test_watchdog_detects_dead_workers_and_calls_on_dead",
+      "summary": "Función test_watchdog_detects_dead_workers_and_calls_on_dead en test_heartbeat.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 60 de test_heartbeat.py."
+    },
+    {
+      "id": "function:tests/test_heartbeat.py:test_watchdog_no_dead_workers_skips_callback",
+      "summary": "Función test_watchdog_no_dead_workers_skips_callback en test_heartbeat.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 76 de test_heartbeat.py."
+    },
+    {
+      "id": "function:tests/test_heartbeat.py:test_watchdog_uses_config_timeout",
+      "summary": "Función test_watchdog_uses_config_timeout en test_heartbeat.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 101 de test_heartbeat.py."
+    },
+    {
+      "id": "function:tests/test_heartbeat.py:test_watchdog_syncs_status_before_detecting_dead_workers",
+      "summary": "Función test_watchdog_syncs_status_before_detecting_dead_workers en test_heartbeat.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 122 de test_heartbeat.py."
+    },
+    {
+      "id": "file:tests/test_main.py",
+      "summary": "Pruebas unitarias para el módulo main del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_main.py:test_on_dead_workers_reenqueues_running_tasks",
+      "summary": "Función test_on_dead_workers_reenqueues_running_tasks en test_main.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 16 de test_main.py."
+    },
+    {
+      "id": "function:tests/test_main.py:test_on_dead_workers_checks_every_dead_worker",
+      "summary": "Función test_on_dead_workers_checks_every_dead_worker en test_main.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 48 de test_main.py."
+    },
+    {
+      "id": "file:tests/test_persistence.py",
+      "summary": "Pruebas unitarias para el módulo persistence del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_persistence.py:make_db",
+      "summary": "Función make_db en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 19 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_connect_creates_pool_and_migrates",
+      "summary": "Función test_connect_creates_pool_and_migrates en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 39 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_save_task_sends_all_columns",
+      "summary": "Función test_save_task_sends_all_columns en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 88 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_load_task_maps_row_with_json_string_payload",
+      "summary": "Función test_load_task_maps_row_with_json_string_payload en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 144 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_load_pending_tasks_maps_and_orders",
+      "summary": "Función test_load_pending_tasks_maps_and_orders en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 185 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_beat_upserts_worker",
+      "summary": "Función test_beat_upserts_worker en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 206 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_get_heartbeats_serializes_rows",
+      "summary": "Función test_get_heartbeats_serializes_rows en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 219 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_get_dead_workers_uses_config_timeout_by_default",
+      "summary": "Función test_get_dead_workers_uses_config_timeout_by_default en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 237 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_mark_dead_workers_updates_status_column",
+      "summary": "Función test_mark_dead_workers_updates_status_column en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 278 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_save_audit_writes_both_tables",
+      "summary": "Función test_save_audit_writes_both_tables en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 305 de test_persistence.py."
+    },
+    {
+      "id": "function:tests/test_persistence.py:test_save_audit_swallows_callback_errors",
+      "summary": "Función test_save_audit_swallows_callback_errors en test_persistence.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 343 de test_persistence.py."
+    },
+    {
+      "id": "file:tests/test_run_agent.py",
+      "summary": "Pruebas unitarias para el módulo run_agent del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:_fast_agents",
+      "summary": "Función _fast_agents en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 18 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_create_pool_passes_db_config",
+      "summary": "Función test_create_pool_passes_db_config en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 27 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_db_config_reads_credentials_from_environment",
+      "summary": "Función test_db_config_reads_credentials_from_environment en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 56 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_db_config_invalid_port_falls_back",
+      "summary": "Función test_db_config_invalid_port_falls_back en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 81 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_trace_writer_writes_each_event_to_both_tables",
+      "summary": "Función test_trace_writer_writes_each_event_to_both_tables en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 93 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_trace_writer_error_path_writes_error_and_rollbacks",
+      "summary": "Función test_trace_writer_error_path_writes_error_and_rollbacks en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 118 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_trace_writer_retry_and_error_methods",
+      "summary": "Función test_trace_writer_retry_and_error_methods en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 140 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:_all_executions",
+      "summary": "Función _all_executions en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 205 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_run_pipeline_success_marks_running_then_succeeded",
+      "summary": "Función test_run_pipeline_success_marks_running_then_succeeded en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 209 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_run_pipeline_error_marks_failed_and_reraises",
+      "summary": "Función test_run_pipeline_error_marks_failed_and_reraises en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 244 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_main_runs_pipeline_and_closes_pool",
+      "summary": "Función test_main_runs_pipeline_and_closes_pool en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 265 de test_run_agent.py."
+    },
+    {
+      "id": "function:tests/test_run_agent.py:test_main_uses_default_topic",
+      "summary": "Función test_main_uses_default_topic en test_run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 277 de test_run_agent.py."
+    },
+    {
+      "id": "file:tests/test_subagents.py",
+      "summary": "Pruebas unitarias para el módulo subagents del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_heartbeat_watch_logs_freeze",
+      "summary": "Función test_heartbeat_watch_logs_freeze en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 44 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_success_audits_start_and_ok",
+      "summary": "Función test_run_task_success_audits_start_and_ok en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 61 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_retries_after_failure_with_backoff",
+      "summary": "Función test_run_task_retries_after_failure_with_backoff en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 76 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_gives_up_after_max_attempts",
+      "summary": "Función test_run_task_gives_up_after_max_attempts en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 93 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_aborts_after_shutdown",
+      "summary": "Función test_run_task_aborts_after_shutdown en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 109 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_audit_failure_is_not_critical",
+      "summary": "Función test_audit_failure_is_not_critical en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 123 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_retries_after_freeze",
+      "summary": "Función test_run_task_retries_after_freeze en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 142 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:_make_pool",
+      "summary": "Función _make_pool en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 169 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_pipeline_chains_agents_sequentially",
+      "summary": "Función test_pipeline_chains_agents_sequentially en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 177 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_shutdown_all_signals_every_agent",
+      "summary": "Función test_shutdown_all_signals_every_agent en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 195 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_rejected_when_breaker_is_open",
+      "summary": "Función test_run_task_rejected_when_breaker_is_open en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 212 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_run_task_updates_breaker_on_failure_and_success",
+      "summary": "Función test_run_task_updates_breaker_on_failure_and_success en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 233 de test_subagents.py."
+    },
+    {
+      "id": "function:tests/test_subagents.py:test_subagent_breaker_can_be_disabled",
+      "summary": "Función test_subagent_breaker_can_be_disabled en test_subagents.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 247 de test_subagents.py."
+    },
+    {
+      "id": "file:tests/test_tasks.py",
+      "summary": "Pruebas unitarias para el módulo tasks del orquestador de subagentes NODOZERO.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_success_path",
+      "summary": "Función test_execute_success_path en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 17 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_failure_schedules_retry_with_backoff",
+      "summary": "Función test_execute_failure_schedules_retry_with_backoff en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 39 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_backoff_grows_exponentially",
+      "summary": "Función test_execute_backoff_grows_exponentially en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 59 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_backoff_is_capped_at_max_delay",
+      "summary": "Función test_execute_backoff_is_capped_at_max_delay en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 76 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_exhausts_attempts_and_fails",
+      "summary": "Función test_execute_exhausts_attempts_and_fails en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 92 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_cancellation_marks_cancelled",
+      "summary": "Función test_execute_cancellation_marks_cancelled en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 108 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_execute_always_saves_even_if_agent_raises",
+      "summary": "Función test_execute_always_saves_even_if_agent_raises en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 123 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_worker_spawns_pending_tasks",
+      "summary": "Función test_worker_spawns_pending_tasks en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 140 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_worker_does_not_double_spawn_running_task",
+      "summary": "Función test_worker_does_not_double_spawn_running_task en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 162 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_worker_stop_cancels_inflight_tasks",
+      "summary": "Función test_worker_stop_cancels_inflight_tasks en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 183 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_worker_handles_empty_queue",
+      "summary": "Función test_worker_handles_empty_queue en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 203 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_submit_creates_pending_task",
+      "summary": "Función test_submit_creates_pending_task en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 227 de test_tasks.py."
+    },
+    {
+      "id": "function:tests/test_tasks.py:test_register_start_and_stop_workers",
+      "summary": "Función test_register_start_and_stop_workers en test_tasks.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 260 de test_tasks.py."
+    }
+  ],
+  "edges": [
+    {
+      "source": "class:tests/fakes.py:FakePool",
+      "target": "class:tests/fakes.py:_AcquireCtx",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/fakes.py:FakeConn",
+      "target": "class:tests/fakes.py:FakePool",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/fakes.py:FakePGConn",
+      "target": "class:tests/fakes.py:FakePGCursor",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:tests/fakes.py:FakePGPool",
+      "target": "class:tests/fakes.py:FakePGConn",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_auth.py:secured_app",
+      "target": "function:tests/test_auth.py:_build_app",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_save_task_sends_all_columns",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_load_task_maps_row_with_json_string_payload",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_load_pending_tasks_maps_and_orders",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_beat_upserts_worker",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_get_heartbeats_serializes_rows",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_get_dead_workers_uses_config_timeout_by_default",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_mark_dead_workers_updates_status_column",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_save_audit_writes_both_tables",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_persistence.py:test_save_audit_swallows_callback_errors",
+      "target": "function:tests/test_persistence.py:make_db",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_run_agent.py:test_run_pipeline_success_marks_running_then_succeeded",
+      "target": "function:tests/test_run_agent.py:_all_executions",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_run_agent.py:test_run_pipeline_error_marks_failed_and_reraises",
+      "target": "function:tests/test_run_agent.py:_all_executions",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_run_agent.py:test_main_runs_pipeline_and_closes_pool",
+      "target": "function:tests/test_run_agent.py:_all_executions",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_run_agent.py:test_main_uses_default_topic",
+      "target": "function:tests/test_run_agent.py:_all_executions",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_subagents.py:test_pipeline_chains_agents_sequentially",
+      "target": "function:tests/test_subagents.py:_make_pool",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_subagents.py:test_shutdown_all_signals_every_agent",
+      "target": "function:tests/test_subagents.py:_make_pool",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

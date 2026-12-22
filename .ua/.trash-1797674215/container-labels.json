@@ -1,0 +1,76 @@
+[
+  {
+    "layerId": "pruebas",
+    "labels": [
+      {
+        "name": "Auditoría y autenticación",
+        "nodeIds": [
+          "file:tests/test_audit.py",
+          "file:tests/test_auth.py"
+        ]
+      },
+      {
+        "name": "Resiliencia y configuración",
+        "nodeIds": [
+          "file:tests/test_circuit_breaker.py",
+          "file:tests/test_config.py"
+        ]
+      },
+      {
+        "name": "API y bus de eventos",
+        "nodeIds": [
+          "file:tests/test_endpoints.py",
+          "file:tests/test_events_bus.py"
+        ]
+      },
+      {
+        "name": "Núcleo y persistencia",
+        "nodeIds": [
+          "file:tests/test_main.py",
+          "file:tests/test_models.py",
+          "file:tests/test_persistence.py"
+        ]
+      },
+      {
+        "name": "Ejecución y tareas",
+        "nodeIds": [
+          "file:tests/test_run_agent.py",
+          "file:tests/test_subagents.py",
+          "file:tests/test_tasks.py"
+        ]
+      }
+    ]
+  },
+  {
+    "layerId": "generado",
+    "labels": [
+      {
+        "name": "Caché de pytest",
+        "nodeIds": [
+          "file:.pytest_cache/CACHEDIR.TAG",
+          "file:.pytest_cache/v/cache/lastfailed",
+          "file:.pytest_cache/v/cache/nodeids"
+        ]
+      },
+      {
+        "name": "Caché de ruff",
+        "nodeIds": [
+          "file:.ruff_cache/0.17.8/13176395697806144072",
+          "file:.ruff_cache/0.17.8/132972358229075841",
+          "file:.ruff_cache/0.17.8/1605110980972526461",
+          "file:.ruff_cache/0.17.8/16766130087936329743",
+          "file:.ruff_cache/0.17.8/4091346548818156427",
+          "file:.ruff_cache/0.17.8/9156403315981405721",
+          "file:.ruff_cache/CACHEDIR.TAG"
+        ]
+      },
+      {
+        "name": "Ignorado y raíz",
+        "nodeIds": [
+          "file:.dockerignore",
+          "file:graphify-out/.graphify_root"
+        ]
+      }
+    ]
+  }
+]

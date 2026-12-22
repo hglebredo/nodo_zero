@@ -1,0 +1,492 @@
+{
+  "nodes": [
+    {
+      "id": "config:graphify-out/cache/stat-index.json",
+      "summary": "Archivo de configuración stat-index.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:nodozero/run_agent.py",
+      "summary": "Script de ejecución del agente NODOZERO. Configura el entorno y lanza el orquestador principal.",
+      "tags": [
+        "código",
+        "exportaciones",
+        "clases",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:nodozero/run_agent.py:_env_int",
+      "summary": "Función _env_int en run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 36 de run_agent.py."
+    },
+    {
+      "id": "function:nodozero/run_agent.py:create_pool",
+      "summary": "Función create_pool en run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 64 de run_agent.py."
+    },
+    {
+      "id": "function:nodozero/run_agent.py:run_pipeline",
+      "summary": "Función run_pipeline en run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Definida en la línea 225 de run_agent.py."
+    },
+    {
+      "id": "function:nodozero/run_agent.py:main",
+      "summary": "Función main en run_agent.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 318 de run_agent.py."
+    },
+    {
+      "id": "class:nodozero/run_agent.py:TraceWriter",
+      "summary": "Clase TraceWriter en run_agent.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 72 de run_agent.py."
+    },
+    {
+      "id": "file:tests/conftest.py",
+      "summary": "Configuración de fixtures y utilidades compartidas para el suite de pruebas pytest del proyecto.",
+      "tags": [
+        "código",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/conftest.py:_install_asyncpg_stub",
+      "summary": "Función _install_asyncpg_stub en conftest.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 20 de conftest.py."
+    },
+    {
+      "id": "function:tests/conftest.py:_install_psycopg2_stub",
+      "summary": "Función _install_psycopg2_stub en conftest.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 43 de conftest.py."
+    },
+    {
+      "id": "file:tests/test_circuit_breaker.py",
+      "summary": "Pruebas unitarias para el módulo de interruptor de circuito del orquestador.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "clases",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_circuit_breaker.py:test_breaker_opens_after_consecutive_failures",
+      "summary": "Función test_breaker_opens_after_consecutive_failures en test_circuit_breaker.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 37 de test_circuit_breaker.py."
+    },
+    {
+      "id": "function:tests/test_circuit_breaker.py:test_breaker_rejects_calls_while_open",
+      "summary": "Función test_breaker_rejects_calls_while_open en test_circuit_breaker.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 52 de test_circuit_breaker.py."
+    },
+    {
+      "id": "function:tests/test_circuit_breaker.py:test_breaker_half_open_probe_success_closes_and_resets",
+      "summary": "Función test_breaker_half_open_probe_success_closes_and_resets en test_circuit_breaker.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 64 de test_circuit_breaker.py."
+    },
+    {
+      "id": "function:tests/test_circuit_breaker.py:test_breaker_half_open_probe_failure_reopens",
+      "summary": "Función test_breaker_half_open_probe_failure_reopens en test_circuit_breaker.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 82 de test_circuit_breaker.py."
+    },
+    {
+      "id": "function:tests/test_circuit_breaker.py:test_breaker_half_open_limits_concurrent_probes",
+      "summary": "Función test_breaker_half_open_limits_concurrent_probes en test_circuit_breaker.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 98 de test_circuit_breaker.py."
+    },
+    {
+      "id": "function:tests/test_circuit_breaker.py:test_breaker_reset_manual_and_to_dict",
+      "summary": "Función test_breaker_reset_manual_and_to_dict en test_circuit_breaker.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 111 de test_circuit_breaker.py."
+    },
+    {
+      "id": "class:tests/test_circuit_breaker.py:FakeClock",
+      "summary": "Clase FakeClock en test_circuit_breaker.py",
+      "tags": [
+        "clase",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 12 de test_circuit_breaker.py."
+    },
+    {
+      "id": "file:tests/test_config.py",
+      "summary": "Pruebas unitarias para el módulo de configuración del proyecto.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_config.py:test_config_defaults",
+      "summary": "Función test_config_defaults en test_config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 11 de test_config.py."
+    },
+    {
+      "id": "function:tests/test_config.py:test_config_reads_environment",
+      "summary": "Función test_config_reads_environment en test_config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 52 de test_config.py."
+    },
+    {
+      "id": "function:tests/test_config.py:test_config_ignores_invalid_numeric_env",
+      "summary": "Función test_config_ignores_invalid_numeric_env en test_config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 74 de test_config.py."
+    },
+    {
+      "id": "function:tests/test_config.py:test_config_reads_api_key_and_circuit_breaker_env",
+      "summary": "Función test_config_reads_api_key_and_circuit_breaker_env en test_config.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 85 de test_config.py."
+    },
+    {
+      "id": "file:tests/test_events_bus.py",
+      "summary": "Pruebas unitarias para el bus de eventos pub/sub del orquestador.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_events_bus.py:test_subscribe_and_emit_fanout",
+      "summary": "Función test_subscribe_and_emit_fanout en test_events_bus.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 9 de test_events_bus.py."
+    },
+    {
+      "id": "function:tests/test_events_bus.py:test_unsubscribe_stops_delivery",
+      "summary": "Función test_unsubscribe_stops_delivery en test_events_bus.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 21 de test_events_bus.py."
+    },
+    {
+      "id": "function:tests/test_events_bus.py:test_queue_overflow_drops_oldest",
+      "summary": "Función test_queue_overflow_drops_oldest en test_events_bus.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 47 de test_events_bus.py."
+    },
+    {
+      "id": "function:tests/test_events_bus.py:test_stream_yields_events_and_cleans_up",
+      "summary": "Función test_stream_yields_events_and_cleans_up en test_events_bus.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 59 de test_events_bus.py."
+    },
+    {
+      "id": "function:tests/test_events_bus.py:test_stream_auto_unsubscribes_on_close",
+      "summary": "Función test_stream_auto_unsubscribes_on_close en test_events_bus.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 72 de test_events_bus.py."
+    },
+    {
+      "id": "file:tests/test_models.py",
+      "summary": "Pruebas unitarias para los modelos de datos y enumeraciones del sistema.",
+      "tags": [
+        "código",
+        "prueba",
+        "exportaciones",
+        "funciones"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Escrito en python."
+    },
+    {
+      "id": "function:tests/test_models.py:test_task_record_defaults",
+      "summary": "Función test_task_record_defaults en test_models.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 40 de test_models.py."
+    },
+    {
+      "id": "function:tests/test_models.py:test_task_record_to_dict_serializes_status_and_datetimes",
+      "summary": "Función test_task_record_to_dict_serializes_status_and_datetimes en test_models.py",
+      "tags": [
+        "función",
+        "código"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Definida en la línea 63 de test_models.py."
+    },
+    {
+      "id": "file:.ruff_cache/0.17.8/1605110980972526461",
+      "type": "file",
+      "name": "1605110980972526461",
+      "filePath": ".ruff_cache/0.17.8/1605110980972526461",
+      "summary": "Archivo 1605110980972526461 del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.ruff_cache/0.17.8/16766130087936329743",
+      "type": "file",
+      "name": "16766130087936329743",
+      "filePath": ".ruff_cache/0.17.8/16766130087936329743",
+      "summary": "Archivo 16766130087936329743 del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.ruff_cache/0.17.8/4091346548818156427",
+      "type": "file",
+      "name": "4091346548818156427",
+      "filePath": ".ruff_cache/0.17.8/4091346548818156427",
+      "summary": "Archivo 4091346548818156427 del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.ruff_cache/0.17.8/9156403315981405721",
+      "type": "file",
+      "name": "9156403315981405721",
+      "filePath": ".ruff_cache/0.17.8/9156403315981405721",
+      "summary": "Archivo 9156403315981405721 del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    },
+    {
+      "id": "file:.ruff_cache/CACHEDIR.TAG",
+      "type": "file",
+      "name": "CACHEDIR.TAG",
+      "filePath": ".ruff_cache/CACHEDIR.TAG",
+      "summary": "Archivo CACHEDIR.TAG del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .tag."
+    },
+    {
+      "id": "config:graphify-out/.graphify_labels.json.sig",
+      "type": "config",
+      "name": ".graphify_labels.json.sig",
+      "filePath": "graphify-out/.graphify_labels.json.sig",
+      "summary": "Archivo .graphify_labels.json.sig del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .sig."
+    },
+    {
+      "id": "file:graphify-out/.graphify_root",
+      "type": "file",
+      "name": ".graphify_root",
+      "filePath": "graphify-out/.graphify_root",
+      "summary": "Archivo .graphify_root del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    }
+  ],
+  "edges": [
+    {
+      "source": "function:nodozero/run_agent.py:run_pipeline",
+      "target": "class:nodozero/run_agent.py:TraceWriter",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:nodozero/run_agent.py:main",
+      "target": "function:nodozero/run_agent.py:create_pool",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:nodozero/run_agent.py:main",
+      "target": "function:nodozero/run_agent.py:run_pipeline",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_circuit_breaker.py:test_breaker_opens_after_consecutive_failures",
+      "target": "class:tests/test_circuit_breaker.py:FakeClock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_circuit_breaker.py:test_breaker_rejects_calls_while_open",
+      "target": "class:tests/test_circuit_breaker.py:FakeClock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_circuit_breaker.py:test_breaker_half_open_probe_success_closes_and_resets",
+      "target": "class:tests/test_circuit_breaker.py:FakeClock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_circuit_breaker.py:test_breaker_half_open_probe_failure_reopens",
+      "target": "class:tests/test_circuit_breaker.py:FakeClock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_circuit_breaker.py:test_breaker_half_open_limits_concurrent_probes",
+      "target": "class:tests/test_circuit_breaker.py:FakeClock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:tests/test_circuit_breaker.py:test_breaker_reset_manual_and_to_dict",
+      "target": "class:tests/test_circuit_breaker.py:FakeClock",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

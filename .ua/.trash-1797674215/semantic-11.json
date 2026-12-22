@@ -1,0 +1,58 @@
+{
+  "nodes": [
+    {
+      "id": "config:graphify-out/.graphify_labels.json",
+      "summary": "Archivo de configuración .graphify_labels.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:graphify-out/GRAPH_REPORT.md",
+      "summary": "Documentación GRAPH_REPORT.md. Describe aspectos del proyecto para desarrolladores y usuarios.",
+      "tags": [
+        "documentación",
+        "guía",
+        "referencia"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:graphify-out/graph.json",
+      "summary": "Archivo de configuración graph.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "config:graphify-out/manifest.json",
+      "summary": "Archivo de configuración manifest.json. Controla parámetros de entorno y comportamiento del proyecto.",
+      "tags": [
+        "configuración",
+        "entorno",
+        "parámetros"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:graphify-out/graph.html",
+      "type": "file",
+      "name": "graph.html",
+      "filePath": "graphify-out/graph.html",
+      "summary": "Archivo graph.html del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para .html."
+    }
+  ],
+  "edges": []
+}

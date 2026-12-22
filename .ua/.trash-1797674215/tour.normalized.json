@@ -1,0 +1,97 @@
+[
+  {
+    "order": 1,
+    "title": "Visión general del proyecto",
+    "description": "Comienza por README.md y la documentación de arquitectura para entender qué es NODOZERO: un orquestador de subagentes con persistencia en PostgreSQL, observabilidad y métricas en tiempo real. Estos documentos establecen el mapa mental del sistema y anticipan cómo se conectan la API, los workers y la capa de persistencia.",
+    "nodeIds": [
+      "document:README.md",
+      "document:docs/01-arquitectura.md"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Punto de entrada y arranque",
+    "description": "main.py es el punto de entrada que inicializa la configuración, la conexión a PostgreSQL, el bus de eventos y los componentes del orquestador antes de exponer los servicios. run_agent.py complementa este arranque con la ejecución del agente, mostrando cómo se ensambla el sistema en tiempo de ejecución.",
+    "nodeIds": [
+      "file:nodozero/main.py",
+      "file:nodozero/run_agent.py"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Configuración y modelos de dominio",
+    "description": "config.py centraliza la lectura de variables de entorno y los parámetros operativos que el resto de módulos consume. Sobre esa base, models.py define los enums y estructuras de datos (tareas, eventos, estados) que forman el vocabulario compartido entre API, workers y persistencia.",
+    "nodeIds": [
+      "file:nodozero/config.py",
+      "file:nodozero/models.py"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "Bus de eventos y auditoría",
+    "description": "events_bus.py implementa un mecanismo pub/sub con asyncio.Queue para desacoplar la producción y el consumo de eventos del sistema. audit.py se apoya en este flujo para registrar eventos de tareas y agentes de forma persistente, aportando trazabilidad a lo que ocurre en el orquestador.",
+    "nodeIds": [
+      "file:nodozero/events_bus.py",
+      "file:nodozero/audit.py"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Persistencia y esquema de datos",
+    "description": "persistence.py encapsula el acceso a PostgreSQL con asyncpg, incluyendo conexión, migraciones y operaciones de lectura/escritura usadas por el orquestador. init.sql define el esquema inicial de tablas que sostiene ese modelo de almacenamiento, conectando el código con la estructura real de la base de datos.",
+    "nodeIds": [
+      "file:nodozero/persistence.py",
+      "table:init.sql"
+    ],
+    "languageLesson": "En SQL, las migraciones y esquemas deben ser idempotentes y ordenados: definir tablas, claves y restricciones de forma explícita evita inconsistencias cuando el servicio se despliega varias veces."
+  },
+  {
+    "order": 6,
+    "title": "Subagentes y resiliencia",
+    "description": "subagents.py ejecuta subagentes mediante llamadas asíncronas a LLM y coordina su trabajo dentro del orquestador. circuit_breaker.py protege esas llamadas ante fallos en cascada, aplicando un patrón de resiliencia clave para mantener estable el sistema bajo errores externos.",
+    "nodeIds": [
+      "file:nodozero/subagents.py",
+      "file:nodozero/circuit_breaker.py"
+    ]
+  },
+  {
+    "order": 7,
+    "title": "Workers y monitoreo",
+    "description": "tasks.py contiene la lógica de programación y ejecución de tareas asíncronas, consumiendo el modelo de dominio y los servicios de infraestructura. heartbeat.py añade un bucle periódico de vigilancia para detectar workers inactivos, cerrando el ciclo de operación confiable del orquestador.",
+    "nodeIds": [
+      "file:nodozero/tasks.py",
+      "file:nodozero/heartbeat.py"
+    ]
+  },
+  {
+    "order": 8,
+    "title": "API HTTP y WebSocket",
+    "description": "endpoints.py expone la interfaz externa del sistema mediante FastAPI para REST y aiohttp para WebSocket, conectando clientes con tareas, eventos y estado del orquestador. Es la capa donde se materializan los casos de uso definidos por el dominio y la documentación de API.",
+    "nodeIds": [
+      "file:nodozero/endpoints.py",
+      "document:docs/02-api.md"
+    ]
+  },
+  {
+    "order": 9,
+    "title": "Despliegue y configuración operativa",
+    "description": "Dockerfile y docker-compose.yml definen cómo se construye y orquesta el servicio junto a sus dependencias, mientras que .env.example documenta las variables necesarias para ejecutarlo. Esta capa traduce la arquitectura del código en un entorno reproducible de ejecución.",
+    "nodeIds": [
+      "service:Dockerfile",
+      "service:docker-compose.yml",
+      "config:.env.example"
+    ],
+    "languageLesson": "En Docker, los Dockerfiles multi-etapa separan compilación y runtime para reducir tamaño de imagen; en docker-compose, los servicios declaran dependencias y variables de entorno para reproducir el entorno completo."
+  },
+  {
+    "order": 10,
+    "title": "Estrategia de pruebas",
+    "description": "La suite de pruebas valida el comportamiento de los módulos principales con fixtures compartidos y dobles de prueba. conftest.py y fakes.py sostienen escenarios aislados, mientras que test_main.py y test_endpoints.py ejemplifican cómo se verifican el arranque y la API sin depender de infraestructura real.",
+    "nodeIds": [
+      "file:tests/conftest.py",
+      "file:tests/fakes.py",
+      "file:tests/test_main.py",
+      "file:tests/test_endpoints.py"
+    ]
+  }
+]

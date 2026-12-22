@@ -1,0 +1,53 @@
+{
+  "nodes": [
+    {
+      "id": "service:Dockerfile",
+      "summary": "Definición de imagen Docker Dockerfile. Construye el entorno de ejecución del orquestador de subagentes.",
+      "tags": [
+        "contenización",
+        "infraestructura",
+        "despliegue"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "service:docker-compose.yml",
+      "summary": "Orquestación de servicios con docker-compose.yml. Define contenedores, redes y volúmenes para desarrollo y despliegue.",
+      "tags": [
+        "contenización",
+        "infraestructura",
+        "despliegue"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:.dockerignore",
+      "type": "file",
+      "name": ".dockerignore",
+      "filePath": ".dockerignore",
+      "summary": "Archivo .dockerignore del proyecto NODOZERO.",
+      "tags": [
+        "archivo",
+        "proyecto"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Sin parser estructural disponible para extensión desconocida."
+    }
+  ],
+  "edges": [
+    {
+      "source": "service:Dockerfile",
+      "target": "file:nodozero/main.py",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "service:docker-compose.yml",
+      "target": "file:nodozero/main.py",
+      "type": "deploys",
+      "direction": "forward",
+      "weight": 0.7
+    }
+  ]
+}
