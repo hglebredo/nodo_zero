@@ -50,6 +50,7 @@ coverage.xml
 *.lcov
 .hypothesis/
 .pytest_cache/
+.pytest_tmp/
 cover/
 
 # Translations
@@ -221,3 +222,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.specs/
+.done/
+.codegraph/
+
+# Scraped data / local artifacts
+data/
+
+# Graphify 
+graphify-out/
